@@ -175,3 +175,34 @@ You can type "exit" to cancel.
 
 ![](https://i.imgur.com/LCkM2Ak.png)
 
+### Sideloading Firmware
+
+To sideload firmware onto your Quest, choose the Sideload Firmware option
+
+**Make sure to boot your Quest1/2 into Recovery mode!!**
+
+To boot your quest into recovery mode, Shut down your quest.
+
+Once your quest is off, hold down both the power and volume down buttons at the same time until you see this screen:
+
+![](https://i.imgur.com/97PVwlA.png)
+
+Then using the volume buttons, scroll down to the "Sideload update" option and use the power button to select it.
+
+Your screen will turn black, this is normal. Now make sure your quest is plugged in to your computer and type in the directory of the firmware .zip (including the file name) **Make sure that both the file name and directory does NOT have a space, or it wont work!**
+
+Once it has finished sideloading, your quest should automatically reboot itself. It may take a while for it to fully boot because it is applying the update so be patient!
+
+### Downloading Firmware Files
+
+To download firmware files, choose the Download Firmware Files option
+
+Then select the firmware of your choice and your default browser will open with a download link.
+
+If you would like to sideload that firmware, it will ask you if you want to.
+
+### Disabling/Enabling the Proximity sensor
+
+If you would like to disable/enable the proximity sensor, choose the Disable Proximity Sensor option
+
+Then just choose wether to enable or disable it.
