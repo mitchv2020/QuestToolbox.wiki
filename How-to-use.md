@@ -118,9 +118,60 @@ Then click on the "Remux Rendered Files" option.
 
 Then you want to enter the directory of the audio.wav and video.v264 on your computer.
 
+![](https://i.imgur.com/tTRRrnh.png)
+
 It will then remux the two files into one .mp4 file. Once the remuxing has finished you can watch the video and see if the audio is out of sync. If it does need to be synced, then click on "Yes" on the QuestToolbox window: 
 
 ![](https://i.imgur.com/06s8h0x.png)
 
 Once the whole process is done, You can watch the mp4 file and you will see your recording!
+
+***
+
+# Changing the Quest's Resolution
+
+To change the Quest's resolution, choose the "Change Quest Resolution" in the main menu:
+
+![](https://i.imgur.com/Al5oMB7.png)
+
+Then choose which one you would like to do:
+**Default resolution is a bit broken right now**
+
+![](https://i.imgur.com/koxgBgl.png)
+
+***
+
+# Updating QuestToolbox
+
+To update QuestToolbox, choose the "Update QuestToolbox" option in the main menu:
+
+This will open your default browser onto the latest release of QuestToolbox.
+
+***
+
+# ADB Options
+
+### Setup wireless ADB
+
+To setup wireless ADB, choose the Wireless ADB option
+
+Then type in the local IP of your Quest (you can find this out through your router settings):
+
+![](https://i.imgur.com/NXNlBpc.png)
+
+If it successfully connected then you can unplug your Quest!
+
+### Disconnecting Wireless ADB
+
+To disconnect wireless ADB, choose the Disconnect Wireless ADB option
+
+Wireless ADB should then be disconnected.
+
+### Custom ADB Command
+
+To do a custom ADB command, choose the Custom ADB Command option and type in the command of your choice (make sure you know what you are doing!!)
+
+You can type "exit" to cancel.
+
+![](https://i.imgur.com/LCkM2Ak.png)
 
