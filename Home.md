@@ -1,4 +1,8 @@
-## Welcome to the QuestToolbox wiki!
+# Welcome to the QuestToolbox wiki!
+
+***
+
+# How to use
 
 # Changing Recording Resolution/FPS
 
