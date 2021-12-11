@@ -80,3 +80,47 @@ To stop wired ALVR, just close the "Wired ALVR" window.
 
 ***
 
+# Change refresh rate
+
+To change the refresh rate of your quest, choose the "Change Refresh Rate" option in the main menu:
+
+![](https://i.imgur.com/xxTlh2S.png)
+
+Then choose the refresh rate that you would like:
+
+![](https://i.imgur.com/SYug4rB.png)
+
+***
+
+# Replay Tools (Beat Saber)
+
+To use the replay tools, choose the "Replay Tools" option in the main menu:
+
+![](https://i.imgur.com/O2NpoXc.png)
+
+To render the replay, click on "Render Files":
+
+![](https://i.imgur.com/pIBkPj6.png)
+
+A new window will open which you must keep open while the rendering process if happening, or you could corrupt the recording.
+
+![](https://i.imgur.com/mPH5Kxg.png)
+
+You can now start rendering the replay on the quest.
+
+Once the render has completed, you can close that window and press enter on the QuestToolbox window.
+
+Then you want to go on the quest internal storage on your pc and find the "audio.wav" and "video.h264" files and put them on your PC.
+
+Then click on the "Remux Rendered Files" option.
+
+![](https://i.imgur.com/PYkagCR.png)
+
+Then you want to enter the directory of the audio.wav and video.v264 on your computer.
+
+It will then remux the two files into one .mp4 file. Once the remuxing has finished you can watch the video and see if the audio is out of sync. If it does need to be synced, then click on "Yes" on the QuestToolbox window: 
+
+![](https://i.imgur.com/06s8h0x.png)
+
+Once the whole process is done, You can watch the mp4 file and you will see your recording!
+
