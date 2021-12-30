@@ -187,7 +187,10 @@ Once your quest is off, hold down both the power and volume down buttons at the 
 
 ![](https://i.imgur.com/97PVwlA.png)
 
-Then using the volume buttons, scroll down to the "Sideload update" option and use the power button to select it.
+Before continuing, we can only guarentee that these firmware files work on the Oculus Quest 2 since we dont own a quest 1. we are not held 
+responsible if you brick your quest!
+
+Then (after you have read the warning above) using the volume buttons, scroll down to the "Sideload update" option and use the power button to select it.
 
 Your screen will turn black, this is normal. Now make sure your quest is plugged in to your computer and type in the directory of the firmware .zip (including the file name) **Make sure that both the file name and directory does NOT have a space, or it wont work!**
 
