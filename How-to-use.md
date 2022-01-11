@@ -116,7 +116,7 @@ Then click on the "Remux Rendered Files" option.
 
 ![](https://i.imgur.com/PYkagCR.png)
 
-Then you want to enter the directory of the audio.wav and video.v264 on your computer.
+You now want to enter the directory of the audio.wav and video.h264 on your computer.
 
 ![](https://i.imgur.com/tTRRrnh.png)
 
